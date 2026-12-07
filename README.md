@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Kunalkumar R Korote 👋
 
-<!--
-**KUNALKOROTEDEV/KUNALKOROTEDEV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Frontend Web Developer | Responsive Landing Pages & Modern Websites
 
-Here are some ideas to get you started:
+I build clean, fast-loading, and mobile-friendly websites and landing pages that help businesses showcase their work and turn visitors into inquiries.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Core Stack:** HTML5, CSS3, JavaScript, Responsive Web Design
+- **Focus Areas:** Business Landing Pages, Agency & Service Sites, Portfolio Websites, UI Fixes & Optimization
+- **Location:** Nagpur, Maharashtra, India (IST)
+
+---
+
+### Featured Live Projects
+*(Live links will be updated here as each project is published via GitHub Pages)*
+
+1. **Modern Business Landing Page** — Clean, responsive hero, services, and inquiry layout.
+2. **Dark-Mode Portfolio / Showcase** — Sleek dark UI with structured sections and mobile adaptation.
+3. **Interactive Web Prototype** — JavaScript-driven UI components and responsive layout.
+
+---
+
+### Work With Me
+- Available for freelance frontend and landing page projects on **Upwork**.
+- Focused on clear communication, clean code, and on-time delivery.
